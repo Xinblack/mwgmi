@@ -1,0 +1,167 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "GMI paper decision receipt",
+  "type": "object",
+  "required": [
+    "id",
+    "mode",
+    "instrument_id",
+    "venue",
+    "observed_at_utc",
+    "quote",
+    "state",
+    "evidence",
+    "setup",
+    "invalidation",
+    "policy_version",
+    "reason",
+    "review_condition"
+  ],
+  "properties": {
+    "id": {
+      "type": "string",
+      "minLength": 1
+    },
+    "mode": {
+      "const": "PAPER_ONLY"
+    },
+    "instrument_id": {
+      "type": "string"
+    },
+    "venue": {
+      "type": "string"
+    },
+    "observed_at_utc": {
+      "type": "string",
+      "format": "date-time"
+    },
+    "quote": {
+      "type": "object",
+      "required": [
+        "bid",
+        "ask",
+        "as_of_utc",
+        "source"
+      ],
+      "properties": {
+        "bid": {
+          "type": [
+            "number",
+            "null"
+          ],
+          "minimum": 0
+        },
+        "ask": {
+          "type": [
+            "number",
+            "null"
+          ],
+          "minimum": 0
+        },
+        "as_of_utc": {
+          "type": [
+            "string",
+            "null"
+          ],
+          "format": "date-time"
+        },
+        "source": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "is_delayed": {
+          "type": "boolean"
+        }
+      }
+    },
+    "state": {
+      "enum": [
+        "WAIT",
+        "REJECT",
+        "PAPER_CANDIDATE",
+        "PAPER_PENDING",
+        "PAPER_PARTIAL",
+        "PAPER_FILLED",
+        "PAPER_CLOSED",
+        "RECONCILE_REQUIRED"
+      ]
+    },
+    "evidence": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      }
+    },
+    "setup": {
+      "type": "string"
+    },
+    "invalidation": {
+      "type": "string"
+    },
+    "policy_version": {
+      "type": "string"
+    },
+    "reason": {
+      "type": "string"
+    },
+    "review_condition": {
+      "type": "string"
+    },
+    "paper_ticket_id": {
+      "type": [
+        "string",
+        "null"
+      ]
+    },
+    "simulated_fill_price": {
+      "type": [
+        "number",
+        "null"
+      ]
+    },
+    "after_cost_pnl_usd": {
+      "type": [
+        "number",
+        "null"
+      ]
+    }
+  },
+  "additionalProperties": false,
+  "allOf": [
+    {
+      "if": {
+        "properties": {
+          "state": {
+            "const": "PAPER_CANDIDATE"
+          }
+        }
+      },
+      "then": {
+        "properties": {
+          "quote": {
+            "properties": {
+              "bid": {
+                "type": "number",
+                "exclusiveMinimum": 0
+              },
+              "ask": {
+                "type": "number",
+                "exclusiveMinimum": 0
+              },
+              "as_of_utc": {
+                "type": "string",
+                "format": "date-time"
+              },
+              "source": {
+                "type": "string",
+                "minLength": 1
+              }
+            }
+          }
+        }
+      }
+    }
+  ]
+}

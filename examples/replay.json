@@ -1,0 +1,1 @@
+{"source":"FICTIONAL — not historical or live market data","symbol":"DEMO-XYZ","units":"fictional USD per unit","paths":{"trend":[100,102,105,107,106,104,101],"whipsaw":[100,101,99,102,100,101,98],"gap":[100,103,106,99,97,98,96],"fall":[100,99,97,96,94,93,92]},"purpose":"Demonstrate stop ratchets, simulated triggers, gaps and WAIT states. No prediction or profitability claim."}

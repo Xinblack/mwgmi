@@ -1,0 +1,3 @@
+# Evaluate trading bot claims
+
+Analyze [public claim URL or description] for what is directly observed vs asserted. Ask whether results are paper, backtest, or verified live; complete ledger, capital/deposits/withdrawals, net fees, spread/slippage, drawdown, period, sample size, parameter trials, holdout, benchmark, survivorship and out-of-sample? Check code licenses and pinned commits; do not copy code or scrape protected content. A promotional screenshot is not a validated return. Flag guaranteed-return claims, credential requests and agency risks. Return VERIFIED / SELF-REPORTED / UNKNOWN for each claim and an independent proof plan, not a trade signal.

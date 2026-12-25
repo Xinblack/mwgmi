@@ -1,0 +1,3 @@
+# Flip and whipsaw review
+
+Given fictional LONG/SHORT/FLAT signals, do not reverse solely due to a new signal. Separate existing position, pending/partial fills, new proposed direction and venue state. Require a verified flat/reconciled state before a new opposite paper proposal, fresh evidence and distinct invalidation; no automatic double exposure. Simulate flip-churn fees/spread, whipsaw, cooldown and kill-switch; reject contradictory signal or stale ledger. A cooldown is a review condition, not universally optimal. Return a table of proposed flip vs actual simulated state, cost and reason WAIT/REJECT.

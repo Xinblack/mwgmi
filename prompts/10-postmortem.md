@@ -1,0 +1,3 @@
+# Journal and critique
+
+Read the paper ledger only; count proposed, WAIT, rejected, simulated pending/filled/closed/reconciled and unresolved separately. Show after-cost hypothetical net result, realized vs unrealized simulated amounts, sample size, win/loss distribution, expectancy and drawdown with assumptions. Separate model correctness from strategy performance. Identify one avoidable decision/process flaw, one uncertain factor, one proposed improvement, one regression test. Preserve original receipt, append a correction and version. Do not infer profits from screenshots or public settlement.

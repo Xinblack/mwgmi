@@ -1,0 +1,8 @@
+.env
+.env.*
+*.pem
+*.key
+secrets/
+private/
+*.sqlite*
+__pycache__/
