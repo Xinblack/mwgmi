@@ -1,0 +1,190 @@
+{
+  "profile": "MWGMI learning profile for SIGILWIRE/0.1",
+  "repository": "https://github.com/Xinblack/mwgmi",
+  "commit": "e89b67b19abc5e573ba85d137ad36bfe5298ef38",
+  "observed_date": "2026-12-25",
+  "blob_hash_algorithm": "Git object SHA-1 (blob header plus raw bytes), not plain-file SHA-1",
+  "entries": [
+    {
+      "path": ".gitignore",
+      "blob": "316c0a29f698a9e9419b74e8d0600235abd267c1",
+      "url": "https://github.com/Xinblack/mwgmi/blob/e89b67b19abc5e573ba85d137ad36bfe5298ef38/.gitignore",
+      "kind": "reference_data"
+    },
+    {
+      "path": "COUNCIL.md",
+      "blob": "722f2f303d7f9350b25d237100dd4a1f67ad691d",
+      "url": "https://github.com/Xinblack/mwgmi/blob/e89b67b19abc5e573ba85d137ad36bfe5298ef38/COUNCIL.md",
+      "kind": "reference_text"
+    },
+    {
+      "path": "examples/decision.json",
+      "blob": "cbfaaefbe944fd5b5039f2f305be836f6cc4fb86",
+      "url": "https://github.com/Xinblack/mwgmi/blob/e89b67b19abc5e573ba85d137ad36bfe5298ef38/examples/decision.json",
+      "kind": "reference_data"
+    },
+    {
+      "path": "examples/replay.json",
+      "blob": "2edf6a0442941548fd313c2bc9ce9e875edc8346",
+      "url": "https://github.com/Xinblack/mwgmi/blob/e89b67b19abc5e573ba85d137ad36bfe5298ef38/examples/replay.json",
+      "kind": "reference_data"
+    },
+    {
+      "path": "index.html",
+      "blob": "d44e0bd82d08021e932acaa552b4628c88a65a3c",
+      "url": "https://github.com/Xinblack/mwgmi/blob/e89b67b19abc5e573ba85d137ad36bfe5298ef38/index.html",
+      "kind": "inspect_only_code"
+    },
+    {
+      "path": "LICENSE.txt",
+      "blob": "01935171dc44b1175535061430cdfe949d9b2b30",
+      "url": "https://github.com/Xinblack/mwgmi/blob/e89b67b19abc5e573ba85d137ad36bfe5298ef38/LICENSE.txt",
+      "kind": "reference_data"
+    },
+    {
+      "path": "MWGMI-HOLIDAY-STARTER-GUIDE.pdf",
+      "blob": "0e2a0c60923e1f1b5427fa63b252f5fe4368872c",
+      "url": "https://github.com/Xinblack/mwgmi/blob/e89b67b19abc5e573ba85d137ad36bfe5298ef38/MWGMI-HOLIDAY-STARTER-GUIDE.pdf",
+      "kind": "optional_download"
+    },
+    {
+      "path": "MWGMI-Holiday-Starter-Kit.zip",
+      "blob": "f066a77b1165c229694a40a9636a0148bdd1c86a",
+      "url": "https://github.com/Xinblack/mwgmi/blob/e89b67b19abc5e573ba85d137ad36bfe5298ef38/MWGMI-Holiday-Starter-Kit.zip",
+      "kind": "optional_download"
+    },
+    {
+      "path": "paper_guard.py",
+      "blob": "197e3e6bf1d610141819dde0d8d2c7e2d2abec3a",
+      "url": "https://github.com/Xinblack/mwgmi/blob/e89b67b19abc5e573ba85d137ad36bfe5298ef38/paper_guard.py",
+      "kind": "inspect_only_code"
+    },
+    {
+      "path": "policy.example.json",
+      "blob": "a0e48903cbf8b2a8135e310d3913cb9eec54973c",
+      "url": "https://github.com/Xinblack/mwgmi/blob/e89b67b19abc5e573ba85d137ad36bfe5298ef38/policy.example.json",
+      "kind": "reference_data"
+    },
+    {
+      "path": "PROMPT-GUIDE.md",
+      "blob": "fe0e423cbbe34a3c258801e3d57e78910e7b1bfa",
+      "url": "https://github.com/Xinblack/mwgmi/blob/e89b67b19abc5e573ba85d137ad36bfe5298ef38/PROMPT-GUIDE.md",
+      "kind": "reference_text"
+    },
+    {
+      "path": "prompts/00-foundation.md",
+      "blob": "4918a4f44121f3bff7e4763211c74c207f9608d9",
+      "url": "https://github.com/Xinblack/mwgmi/blob/e89b67b19abc5e573ba85d137ad36bfe5298ef38/prompts/00-foundation.md",
+      "kind": "reference_text"
+    },
+    {
+      "path": "prompts/01-market-contract.md",
+      "blob": "af12ca90774ba79c00bfb1f3cdb180e244220835",
+      "url": "https://github.com/Xinblack/mwgmi/blob/e89b67b19abc5e573ba85d137ad36bfe5298ef38/prompts/01-market-contract.md",
+      "kind": "reference_text"
+    },
+    {
+      "path": "prompts/02-quote-gate.md",
+      "blob": "0d9455182a99d1792c2f1245705f8b5cf492912a",
+      "url": "https://github.com/Xinblack/mwgmi/blob/e89b67b19abc5e573ba85d137ad36bfe5298ef38/prompts/02-quote-gate.md",
+      "kind": "reference_text"
+    },
+    {
+      "path": "prompts/03-council.md",
+      "blob": "9d653da05ec9871fc5d5c193c66c3f9f71d50f23",
+      "url": "https://github.com/Xinblack/mwgmi/blob/e89b67b19abc5e573ba85d137ad36bfe5298ef38/prompts/03-council.md",
+      "kind": "reference_text"
+    },
+    {
+      "path": "prompts/04-hypothesis.md",
+      "blob": "7abf8c5ab22d30204fda16cf6ca2765d1c6c1b71",
+      "url": "https://github.com/Xinblack/mwgmi/blob/e89b67b19abc5e573ba85d137ad36bfe5298ef38/prompts/04-hypothesis.md",
+      "kind": "reference_text"
+    },
+    {
+      "path": "prompts/05-risk-veto.md",
+      "blob": "5fed7bac7272683524b992fe04f51d3e997cfcf8",
+      "url": "https://github.com/Xinblack/mwgmi/blob/e89b67b19abc5e573ba85d137ad36bfe5298ef38/prompts/05-risk-veto.md",
+      "kind": "reference_text"
+    },
+    {
+      "path": "prompts/06-exit-trail.md",
+      "blob": "45c9ef7569592a14e865f14e6f4a0f48042c40fd",
+      "url": "https://github.com/Xinblack/mwgmi/blob/e89b67b19abc5e573ba85d137ad36bfe5298ef38/prompts/06-exit-trail.md",
+      "kind": "reference_text"
+    },
+    {
+      "path": "prompts/07-flip-guard.md",
+      "blob": "58632b622884ba7ce06b8d91bbd6114aa6b9ffa9",
+      "url": "https://github.com/Xinblack/mwgmi/blob/e89b67b19abc5e573ba85d137ad36bfe5298ef38/prompts/07-flip-guard.md",
+      "kind": "reference_text"
+    },
+    {
+      "path": "prompts/08-order-lifecycle.md",
+      "blob": "d1320e6414b53d93f4fcad17814eb6b02f2505f7",
+      "url": "https://github.com/Xinblack/mwgmi/blob/e89b67b19abc5e573ba85d137ad36bfe5298ef38/prompts/08-order-lifecycle.md",
+      "kind": "reference_text"
+    },
+    {
+      "path": "prompts/09-paper-harness.md",
+      "blob": "e6b36830a9d24b6370192fc9ce4f987af933c5f2",
+      "url": "https://github.com/Xinblack/mwgmi/blob/e89b67b19abc5e573ba85d137ad36bfe5298ef38/prompts/09-paper-harness.md",
+      "kind": "reference_text"
+    },
+    {
+      "path": "prompts/10-postmortem.md",
+      "blob": "dfcaff6ed3755e6d93e6ca65bce61f2fffa27071",
+      "url": "https://github.com/Xinblack/mwgmi/blob/e89b67b19abc5e573ba85d137ad36bfe5298ef38/prompts/10-postmortem.md",
+      "kind": "reference_text"
+    },
+    {
+      "path": "prompts/11-proof-audit.md",
+      "blob": "a2d4267567d404c37cbb7cf4c59c5a7daf635d66",
+      "url": "https://github.com/Xinblack/mwgmi/blob/e89b67b19abc5e573ba85d137ad36bfe5298ef38/prompts/11-proof-audit.md",
+      "kind": "reference_text"
+    },
+    {
+      "path": "README.md",
+      "blob": "b14164e517cd5068978369e5912b97428fab122a",
+      "url": "https://github.com/Xinblack/mwgmi/blob/e89b67b19abc5e573ba85d137ad36bfe5298ef38/README.md",
+      "kind": "reference_text"
+    },
+    {
+      "path": "RESEARCH.md",
+      "blob": "e9692ed6d818c2ede4fef52e1270d434e2cfe653",
+      "url": "https://github.com/Xinblack/mwgmi/blob/e89b67b19abc5e573ba85d137ad36bfe5298ef38/RESEARCH.md",
+      "kind": "reference_text"
+    },
+    {
+      "path": "rules/01-risk-policy.md",
+      "blob": "3cbcfcb55f440d50656f1e7c98e803ff8445edd7",
+      "url": "https://github.com/Xinblack/mwgmi/blob/e89b67b19abc5e573ba85d137ad36bfe5298ef38/rules/01-risk-policy.md",
+      "kind": "reference_text"
+    },
+    {
+      "path": "rules/02-market-specific.md",
+      "blob": "56cbca277c5a02e3c62c6381368f0da4b95254e7",
+      "url": "https://github.com/Xinblack/mwgmi/blob/e89b67b19abc5e573ba85d137ad36bfe5298ef38/rules/02-market-specific.md",
+      "kind": "reference_text"
+    },
+    {
+      "path": "rules/03-learning-and-ledger.md",
+      "blob": "002a8566081ced479c9078b1e2a802d2dea5222f",
+      "url": "https://github.com/Xinblack/mwgmi/blob/e89b67b19abc5e573ba85d137ad36bfe5298ef38/rules/03-learning-and-ledger.md",
+      "kind": "reference_text"
+    },
+    {
+      "path": "schemas/decision.schema.json",
+      "blob": "dffd2fbfcd3995bfe19cb963fd7360e7e2218901",
+      "url": "https://github.com/Xinblack/mwgmi/blob/e89b67b19abc5e573ba85d137ad36bfe5298ef38/schemas/decision.schema.json",
+      "kind": "reference_data"
+    },
+    {
+      "path": "tests/test_paper_guard.py",
+      "blob": "b3975969269c87be3f0a991bd40cd9e773a6a922",
+      "url": "https://github.com/Xinblack/mwgmi/blob/e89b67b19abc5e573ba85d137ad36bfe5298ef38/tests/test_paper_guard.py",
+      "kind": "inspect_only_code"
+    }
+  ],
+  "free_claim_url": "https://buy.stripe.com/aFaaEX6n2b5F4gO1DV1sR1J"
+}
