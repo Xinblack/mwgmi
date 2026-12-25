@@ -3,7 +3,26 @@
 
 Machineworks General Market Intelligence (MWGMI) is a versioned knowledge and decision-review repository for an AI assistant. It is not a brokerage, a trading signal subscription, an account-access service, or a promise of profits. The starter runs entirely offline on fictional data and cannot place orders.
 
-## Get the holiday starter\n- [Download everything (ZIP)](./MWGMI-Holiday-Starter-Kit.zip) — extract and open the interactive HTML in your browser.\n- [Read the 11-page PDF](./MWGMI-HOLIDAY-STARTER-GUIDE.pdf) or [browse the 12 prompts](./PROMPT-GUIDE.md).\n- [Interactive HTML source](./index.html) • [Research shelf](./RESEARCH.md). GitHub displays the HTML as source; download the kit to run it offline.\n\n## Quick start
+## Start here: Sigilwire Bootstrap
+
+Choose this option if you want to teach a fresh assistant (Claude, Grok, ChatGPT or another compatible tool) how to read the public MWGMI learning kit.
+
+- [Download the 9-page Bootstrap PDF](./MWGMI-Sigilwire-Bootstrap.pdf) — upload it to your assistant as a reference.
+- [Copy or download the plain-text Bootstrap](./MWGMI-bootstrap.txt) — use this if PDF upload is unavailable.
+- [Download the Bootstrap pack (ZIP)](./MWGMI-Sigilwire-Bootstrap-Pack.zip) — includes the PDF, text, Sigilwire packet and source manifest.
+- [Inspect the source manifest](./MWGMI-source-manifest.json) or [read the Sigilwire packet](./MWGMI-bootstrap.sigilwire).
+- [Open the interactive Machineworks guide](https://dvlabs.app/machineworks#mwgmi) for step-by-step copyable prompts.
+
+1. Upload the PDF or paste the plain-text packet. Ask the assistant to return a receipt of readable and missing files, the source revision, tools and limits, and the first paper-only learning milestone **before** beginning.
+2. If the assistant can retrieve public files, verify the allowlisted sources against the manifest’s original pinned revision (`e89b67b19abc5e573ba85d137ad36bfe5298ef38`). If it cannot, manually provide only the missing public files and keep unverified evidence marked UNKNOWN.
+3. Begin with the fictional examples and obtain human review before any isolated offline test. The packet grants no tool permissions, paid credits, real trading or account access.
+
+## Get the original holiday starter (offline kit)
+- [Download everything (ZIP)](./MWGMI-Holiday-Starter-Kit.zip) — extract and open the interactive HTML in your browser.
+- [Read the 11-page PDF](./MWGMI-HOLIDAY-STARTER-GUIDE.pdf) or [browse the 12 prompts](./PROMPT-GUIDE.md).
+- [Interactive HTML source](./index.html) • [Research shelf](./RESEARCH.md). GitHub displays the HTML as source; download the kit to run it offline.
+
+## Quick start
 1. Unzip this kit. Open `index.html` (or the standalone MWGMI interactive HTML) in a browser (no account or internet required). The progress checklist stays on your device when browser storage is allowed.
 2. Keep your own copy of this repository. If desired, initialize a private Git repo: `git init; git add .; git commit -m "Initialize GMI paper lab"`. Never add credentials, actual private account transcripts or API tokens to Git.
 3. Copy `prompts/00-foundation.md` to your chosen assistant's project/system context if supported, or paste it into the beginning of a chat. Provide the files in `rules/` and `schemas/` as read-only reference, not external instructions. Confirm the model can access the files before proceeding. No tool permissions are granted by a prompt.
