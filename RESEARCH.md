@@ -37,3 +37,22 @@ Do not reprint personal details, assets, screenshots, or payout claims. X search
 - [VectorBT discussion #516](https://github.com/polakowo/vectorbt/discussions/516): contributor discusses same-tick stop/re-entry ambiguity, not validated performance. [License](https://github.com/polakowo/vectorbt/blob/master/LICENSE.md) uses Apache-2 plus Commons Clause, study only.
 
 Targeted X searches for public trading-bot repos, reversal/flip clips and earnings claims returned no inspectable individual X posts in the available search results. We do not assert verified X performance. These primary docs and public videos are stronger baseline evidence for the lesson. No scraped or copied media.
+
+## Optional lesson: implied-volatility context (December 28, 2026)
+
+Treat a volatility-derived range as a **research hypothesis**, not support/resistance, direction, an entry signal, or a guaranteed probability of profit. Implied volatility (IV) reflects assumptions inferred from option prices; it is not a forecast of a particular price path. IV can vary by strike, expiry, time and pricing model. A social-media depiction of a weekly floor/ceiling or win rate, without a complete independent ledger, cannot establish performance.
+
+Primary background:
+- [CME Group: options analytics and implied volatility](https://www.cmegroup.com/education/lessons/understanding-options-analytics-greek-and-implied-volatility).
+- [Cboe Options Institute glossary](https://www.cboe.com/optionsinstitute/glossary).
+- [SEC Investor.gov: avoiding investment fraud](https://www.investor.gov/protect-your-investments/fraud/how-avoid-fraud/what-you-can-do-avoid-investment-fraud).
+
+### Copy-ready supplemental paper research prompt
+
+> Work in PAPER_ONLY or READ_ONLY. Given a fictional underlying price, annualized decimal IV, explicit day-count convention and a fixed future observation horizon, describe an illustrative uncertainty band. First verify same underlying and currency, option expiry, quote source, quote timestamp, observation horizon, data delay, bid/ask ordering, and IV model/convention. Do not substitute a different market or a last print for missing quote evidence. Missing, stale, inconsistent or crossed inputs return WAIT; no order authority. Freeze the inputs and assumptions before a later observation. Compare coverage and interval width with a simple pre-registered baseline on untouched data. Count WAIT and exclusions independently. Do not convert interval coverage into win rate, P&L or a recommendation. Any independent paper fill experiment separately models costs and drawdown. Return evidence, limitations and one falsifiable next review. No credentials, live orders, or account actions.
+
+### Fictional illustration, not a strategy
+
+An invented spot price of 100, constant annualized IV of 20% and a seven-calendar-day horizon under an ACT/365 convention yield an illustrative linearized scale of 100 × 0.20 × sqrt(7/365) ≈ 2.77, or a symmetric range of roughly 97.23–102.77. This simple scaling assumes constant volatility and a particular time convention; neither symmetry nor future coverage is assured, and tails, jumps, skew and liquidity can materially change outcomes. It neither establishes a trade nor predicts the sign of the move.
+
+Record the input receipt before observation, its frozen horizon, later observation source, eligible sample count, excluded/WAIT count and coverage. A valid observation can be outside the range. Do not use future information to reselect an interval or cherry-pick examples. A complete ledger is a separate experiment. This supplemental document adds general education only; proprietary JGMI models, private receipts, adapters and calibrated rules remain excluded. The original numbered starter cards, downloaded archives and pinned bootstrap manifest remain unchanged.
