@@ -44,3 +44,6 @@ Evidence -> market context -> candidate -> risk veto -> paper ticket -> simulate
 
 ## Implementation limits
 The offline helpers validate a simple quote gate, illustrative fixed-unit paper quantity and discrete trailing stop, plus a small event consistency test. They do not implement tick/liquidity/correlation/open-position/session balances or full order state transitions, actual fees, real fills, broker eligibility or complete ledger reconciliation. These are curriculum requirements to design/test, not shipped capabilities. Inputs include estimated round-trip per-unit costs; risk estimates are not actual maximum losses. All timestamps in the simple reconciliation helper are fictional numeric values from one clock.
+
+## Lessons
+- [Lessons from the week of December 28, 2026 (JGMI / MWGMI)](./docs/lessons-week-2026-12-28.md)
